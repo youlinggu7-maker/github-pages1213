@@ -1,4 +1,4 @@
-# IRIS智慧農法
+# [IRIS智慧農法](https://youlinggu7-maker.github.io/github-pages1213/test.html)
 
 給國小五、六年級的數學與閱讀遊戲。玩家是山上的小茶農，接下鄰居的委託，用數學照顧茶園，練習「和、差、積、商不變」與閱讀數量關係。
 
